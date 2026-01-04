@@ -1,0 +1,32 @@
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 350px;
+    margin: 100px auto;
+    text-align: center;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+input {
+    padding: 10px;
+    width: 80%;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#message {
+    font-weight: bold;
+    margin-top: 10px;
+}
